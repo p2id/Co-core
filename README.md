@@ -8,7 +8,7 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/atlas-core/atlas-core/ci.yml?branch=main&label=CI)](.github/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](tsconfig.json)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Node](https://img.shields.io/badge/node-%3E%3D18-339933.svg)](package.json)
+[![Node](https://img.shields.io/badge/node-%3E%3D22-339933.svg)](package.json)
 
 [Quick start](#quick-start) · [Concepts](#core-concepts) · [Architecture](#architecture) · [Contributing](#contributing)
 
